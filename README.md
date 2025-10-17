@@ -117,7 +117,7 @@ MediBot is a standalone chatbot platform that converts documents into vector emb
 ### 2.5 Design and Implementation Constraints
 - Use **Python 3.10+**.  
 - Use **FAISS** for vector store; **LangChain** for orchestration.  
-- Local/offline capability preferred (models cached).  
+- Local/offline capability preferred (models cached).         
 - Conform to coding standards (PEP 8).  
 - Privacy: No PHI storage unless explicitly anonymized.
 
